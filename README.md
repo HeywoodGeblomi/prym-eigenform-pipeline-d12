@@ -1,5 +1,7 @@
 # prym-eigenform-pipeline-d12
 
+> **Folded and archived.** This repository has been folded into [HeywoodGeblomi/teichmuller-computational-notes](https://github.com/HeywoodGeblomi/teichmuller-computational-notes), which is now the front door for this work. This repository is archived (read-only) and kept as the record; nothing in it was deleted or changed apart from this note.
+
 **Computational scaffold** for the discriminant-12 McMullen S-shaped Prym eigenform prototype.
 
 This repository provides an exact residual-0 real-multiplication projector, plane-preserving Rauzy generators, an independent geometric construction of $S(1,-2)$, a constrained KZ integrator, and dual Rauzy evaluation code. Regression tests lock the algebraic claims.
